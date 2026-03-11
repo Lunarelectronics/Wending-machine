@@ -1,0 +1,680 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    ARTWORK LOG                                                      )
+(                                                                     )
+(    Drawing          : WENDING_MACHINE.brd                           )
+(    Software Version : 16.6P004                                      )
+(    Date/Time        : Thu Nov 20 16:00:39 2025                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+
+ ******************************************
+ WARNING: DRC OUT OF DATE on this layout.
+ ******************************************
+
+ ---- Photoplot outline rectangle not found ... using drawing extents
+
+
+
+
+ Can't open parameter file ... using default values:
+     DEVICE-TYPE        GERBER6X00
+     G-CODES            NO
+     STATIONS-PER-WHEEL 24
+     FILM-SIZE          24000 16000
+     COORDINATES        ABSOLUTE
+     OUTPUT-UNITS       INCHES
+     FORMAT             5.3
+     ABORT-ON-ERROR     abort film & continue
+     SUPPRESS-LEAD-ZEROES     YES
+     SUPPRESS-TRAIL-ZEROES    NO
+     OPTIMIZE           YES
+     SUPPRESS-EQUAL     YES
+     SCALE              1.0
+
+
+
+ WARNING: Generating english output data from a metric database
+ may cause slight roundoff error of coordinates in output file.
+
+
+
+================================================================
+     PROCESSING FILM < Fab.gbr >
+     TO FILE < C:/LUNAR/2025 - PROJECT/NIRAL BHAI HMI/layout/Fab.gbr > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.2540
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0000
+  Offset y:                           0.0000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+    WARNING: text composed 0 width line found at (-140.3398 425.1373)
+           ... using undefined line width of 0.2540
+
+    WARNING: text having Multiple 0 width lines; all will be treated the same as the first.
+           ... using undefined line width of 0.2540
+
+    WARNING: 0 width line found at (-0.4950 86.1945)
+           ... using undefined line width of 0.2540
+
+    WARNING: Multiple 0 width lines; all will be treated the same as the first.
+           ... using undefined line width of 0.2540
+
+
+
+  APERTURES USED:
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.01000                                  DARK 
+  CIRCLE     0.01500                                  DARK 
+  CIRCLE     0.03000                                  DARK 
+
+     Fab.gbr created with warnings
+
+
+================================================================
+     PROCESSING FILM < slse.gbr >
+     TO FILE < C:/LUNAR/2025 - PROJECT/NIRAL BHAI HMI/layout/slse.gbr > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.2540
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0000
+  Offset y:                           0.0000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED:
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.01000                                  DARK 
+
+     slse.gbr created with warnings
+
+
+================================================================
+     PROCESSING FILM < slpr.gbr >
+     TO FILE < C:/LUNAR/2025 - PROJECT/NIRAL BHAI HMI/layout/slpr.gbr > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.2540
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0000
+  Offset y:                           0.0000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED:
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.00500                                  DARK 
+  CIRCLE     0.00600                                  DARK 
+  CIRCLE     0.00787                                  DARK 
+  CIRCLE     0.00799                                  DARK 
+  CIRCLE     0.00800                                  DARK 
+  CIRCLE     0.00827                                  DARK 
+  CIRCLE     0.00886                                  DARK 
+  CIRCLE     0.01000                                  DARK 
+  CIRCLE     0.01181                                  DARK 
+
+     slpr.gbr created with warnings
+
+
+================================================================
+     PROCESSING FILM < asse.gbr >
+     TO FILE < C:/LUNAR/2025 - PROJECT/NIRAL BHAI HMI/layout/asse.gbr > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.2540
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0000
+  Offset y:                           0.0000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED:
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.01000                                  DARK 
+
+     asse.gbr created with warnings
+
+
+================================================================
+     PROCESSING FILM < aspr.gbr >
+     TO FILE < C:/LUNAR/2025 - PROJECT/NIRAL BHAI HMI/layout/aspr.gbr > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.2540
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0000
+  Offset y:                           0.0000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED:
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.00394                                  DARK 
+  CIRCLE     0.00394                                  DARK 
+  CIRCLE     0.00400                                  DARK 
+  CIRCLE     0.00500                                  DARK 
+  CIRCLE     0.00591                                  DARK 
+  CIRCLE     0.00600                                  DARK 
+  CIRCLE     0.00787                                  DARK 
+  CIRCLE     0.01000                                  DARK 
+  CIRCLE     0.01181                                  DARK 
+
+     aspr.gbr created with warnings
+
+
+================================================================
+     PROCESSING FILM < spse.gbr >
+     TO FILE < C:/LUNAR/2025 - PROJECT/NIRAL BHAI HMI/layout/spse.gbr > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.2540
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0000
+  Offset y:                           0.0000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED:
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.01000                                  DARK 
+
+     spse.gbr created with warnings
+
+
+================================================================
+     PROCESSING FILM < sppr.gbr >
+     TO FILE < C:/LUNAR/2025 - PROJECT/NIRAL BHAI HMI/layout/sppr.gbr > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.2540
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0000
+  Offset y:                           0.0000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED:
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.01000                                  DARK 
+  RECTANGLE  0.01102     x 0.06142      90.000 NO     DARK 
+  RECTANGLE  0.02000     x 0.02799       0.000 NO     DARK 
+  RECTANGLE  0.03402     x 0.03902       0.000 NO     DARK 
+  RECTANGLE  0.03402     x 0.03902      90.000 NO     DARK 
+  RECTANGLE  0.03740     x 0.08465       0.000 NO     DARK 
+  RECTANGLE  0.04500     x 0.06100       0.000 NO     DARK 
+  RECTANGLE  0.04500     x 0.06100      90.000 NO     DARK 
+  RECTANGLE  0.04701     x 0.07098       0.000 NO     DARK 
+  RECTANGLE  0.04701     x 0.07098      90.000 NO     DARK 
+  RECTANGLE  0.05118     x 0.05512       0.000 NO     DARK 
+  RECTANGLE  0.05118     x 0.05512      90.000 NO     DARK 
+  RECTANGLE  0.06100     x 0.02400       0.000 NO     DARK 
+  RECTANGLE  0.06142     x 0.01102      90.000 NO     DARK 
+  RECTANGLE  0.06299     x 0.10236       0.000 NO     DARK 
+  RECTANGLE  0.06299     x 0.10236      90.000 NO     DARK 
+  RECTANGLE  0.08598     x 0.02402       0.000 NO     DARK 
+  RECTANGLE  0.08661     x 0.04724       0.000 NO     DARK 
+  RECTANGLE  0.12600     x 0.32700      90.000 NO     DARK 
+  RECTANGLE  0.12795     x 0.08465       0.000 NO     DARK 
+  RECTANGLE  0.22047     x 0.08268       0.000 NO     DARK 
+
+     sppr.gbr created with warnings
+
+
+================================================================
+     PROCESSING FILM < smse.gbr >
+     TO FILE < C:/LUNAR/2025 - PROJECT/NIRAL BHAI HMI/layout/smse.gbr > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.2540
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0000
+  Offset y:                           0.0000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED:
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.01000                                  DARK 
+  CIRCLE     0.03700                                  DARK 
+  CIRCLE     0.06287                                  DARK 
+  CIRCLE     0.06299                                  DARK 
+  CIRCLE     0.06598                                  DARK 
+  CIRCLE     0.14173                                  DARK 
+  CIRCLE     0.16535                                  DARK 
+  SQUARE     0.06287                     0.000 NO     DARK 
+  SQUARE     0.06299                     0.000 NO     DARK 
+  SQUARE     0.06598                     0.000 NO     DARK 
+  SQUARE     0.14173                     0.000 NO     DARK 
+
+     smse.gbr created with warnings
+
+
+================================================================
+     PROCESSING FILM < smpr.gbr >
+     TO FILE < C:/LUNAR/2025 - PROJECT/NIRAL BHAI HMI/layout/smpr.gbr > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.2540
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0000
+  Offset y:                           0.0000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED:
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.01000                                  DARK 
+  CIRCLE     0.03700                                  DARK 
+  CIRCLE     0.06287                                  DARK 
+  CIRCLE     0.06299                                  DARK 
+  CIRCLE     0.06598                                  DARK 
+  CIRCLE     0.14173                                  DARK 
+  CIRCLE     0.16535                                  DARK 
+  SQUARE     0.06287                     0.000 NO     DARK 
+  SQUARE     0.06299                     0.000 NO     DARK 
+  SQUARE     0.06598                     0.000 NO     DARK 
+  SQUARE     0.14173                     0.000 NO     DARK 
+  RECTANGLE  0.01890     x 0.06929      90.000 NO     DARK 
+  RECTANGLE  0.02402     x 0.03201       0.000 NO     DARK 
+  RECTANGLE  0.03701     x 0.04201       0.000 NO     DARK 
+  RECTANGLE  0.03701     x 0.04201      90.000 NO     DARK 
+  RECTANGLE  0.04134     x 0.08858       0.000 NO     DARK 
+  RECTANGLE  0.05098     x 0.07500       0.000 NO     DARK 
+  RECTANGLE  0.05098     x 0.07500      90.000 NO     DARK 
+  RECTANGLE  0.05100     x 0.06700       0.000 NO     DARK 
+  RECTANGLE  0.05100     x 0.06700      90.000 NO     DARK 
+  RECTANGLE  0.05906     x 0.06299       0.000 NO     DARK 
+  RECTANGLE  0.05906     x 0.06299      90.000 NO     DARK 
+  RECTANGLE  0.06693     x 0.10630       0.000 NO     DARK 
+  RECTANGLE  0.06693     x 0.10630      90.000 NO     DARK 
+  RECTANGLE  0.06900     x 0.03200       0.000 NO     DARK 
+  RECTANGLE  0.06929     x 0.01890      90.000 NO     DARK 
+  RECTANGLE  0.09000     x 0.02799       0.000 NO     DARK 
+  RECTANGLE  0.09055     x 0.05118       0.000 NO     DARK 
+  RECTANGLE  0.13000     x 0.33100      90.000 NO     DARK 
+  RECTANGLE  0.13189     x 0.08858       0.000 NO     DARK 
+  RECTANGLE  0.22441     x 0.08661       0.000 NO     DARK 
+
+     smpr.gbr created with warnings
+
+
+================================================================
+     PROCESSING FILM < outline.gbr >
+     TO FILE < C:/LUNAR/2025 - PROJECT/NIRAL BHAI HMI/layout/outline.gbr > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.2540
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0000
+  Offset y:                           0.0000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED:
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.01000                                  DARK 
+
+     outline.gbr created with warnings
+
+
+================================================================
+     PROCESSING FILM < L3.gbr >
+     TO FILE < C:/LUNAR/2025 - PROJECT/NIRAL BHAI HMI/layout/L3.gbr > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.2540
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0000
+  Offset y:                           0.0000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED:
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.01000                                  DARK 
+
+     L3.gbr created with warnings
+
+
+================================================================
+     PROCESSING FILM < TOP.gbr >
+     TO FILE < C:/LUNAR/2025 - PROJECT/NIRAL BHAI HMI/layout/TOP.gbr > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.0000
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0000
+  Offset y:                           0.0000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+    WARNING: rectangle or unfilled shape composed 0 width line found at (110.4990 0.7110)
+           ... ignored.
+
+    WARNING: Segment with same start and end points at
+	(78.5971 44.1621) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(50.6861 33.6607) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+
+
+  APERTURES USED:
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.01000                                  DARK 
+  CIRCLE     0.01575                                  DARK 
+  CIRCLE     0.01969                                  DARK 
+  CIRCLE     0.02362                                  DARK 
+  CIRCLE     0.02402                                  DARK 
+  CIRCLE     0.03300                                  DARK 
+  CIRCLE     0.03937                                  DARK 
+  CIRCLE     0.05500                                  DARK 
+  CIRCLE     0.05902                                  DARK 
+  CIRCLE     0.06201                                  DARK 
+  CIRCLE     0.13780                                  DARK 
+  CIRCLE     0.16142                                  DARK 
+  SQUARE     0.05500                     0.000 NO     DARK 
+  SQUARE     0.05902                     0.000 NO     DARK 
+  SQUARE     0.06201                     0.000 NO     DARK 
+  SQUARE     0.13780                     0.000 NO     DARK 
+  RECTANGLE  0.01102     x 0.06142      90.000 NO     DARK 
+  RECTANGLE  0.02000     x 0.02799       0.000 NO     DARK 
+  RECTANGLE  0.03402     x 0.03902       0.000 NO     DARK 
+  RECTANGLE  0.03402     x 0.03902      90.000 NO     DARK 
+  RECTANGLE  0.03740     x 0.08465       0.000 NO     DARK 
+  RECTANGLE  0.04500     x 0.06100       0.000 NO     DARK 
+  RECTANGLE  0.04500     x 0.06100      90.000 NO     DARK 
+  RECTANGLE  0.04701     x 0.07098       0.000 NO     DARK 
+  RECTANGLE  0.04701     x 0.07098      90.000 NO     DARK 
+  RECTANGLE  0.05118     x 0.05512       0.000 NO     DARK 
+  RECTANGLE  0.05118     x 0.05512      90.000 NO     DARK 
+  RECTANGLE  0.06100     x 0.02400       0.000 NO     DARK 
+  RECTANGLE  0.06142     x 0.01102      90.000 NO     DARK 
+  RECTANGLE  0.06299     x 0.10236       0.000 NO     DARK 
+  RECTANGLE  0.06299     x 0.10236      90.000 NO     DARK 
+  RECTANGLE  0.08598     x 0.02402       0.000 NO     DARK 
+  RECTANGLE  0.08661     x 0.04724       0.000 NO     DARK 
+  RECTANGLE  0.12600     x 0.32700      90.000 NO     DARK 
+  RECTANGLE  0.12795     x 0.08465       0.000 NO     DARK 
+  RECTANGLE  0.22047     x 0.08268       0.000 NO     DARK 
+
+     TOP.gbr created with warnings
+
+
+================================================================
+     PROCESSING FILM < BOTTOM.gbr >
+     TO FILE < C:/LUNAR/2025 - PROJECT/NIRAL BHAI HMI/layout/BOTTOM.gbr > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.0000
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0000
+  Offset y:                           0.0000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+    WARNING: rectangle or unfilled shape having Multiple 0 width lines; all will be treated the same as the first.
+           ... ignored.
+
+    WARNING: Segment with same start and end points at
+	(96.0019 4.6690) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(95.6965 4.5426) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(87.7179 3.0741) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(86.2821 3.0742) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(71.7179 3.0741) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(70.2821 3.0742) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(55.7179 3.0741) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(54.2821 3.0742) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(39.7179 3.0741) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(38.2821 3.0742) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(23.7179 3.0741) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(22.2821 3.0742) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(7.7179 3.0741) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(6.2821 3.0742) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(84.1805 74.7650) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(84.7105 76.1573) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(46.9173 53.2151) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(48.3044 69.6206) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(45.5019 56.3084) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(83.8535 38.6597) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(71.8168 57.0819) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(67.5952 69.1334) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(72.5249 57.7901) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(73.0045 51.8833) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(76.8897 57.5323) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(74.2231 51.4364) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(41.4992 33.1081) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(26.6555 41.3739) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+    WARNING: Segment with same start and end points at
+	(46.6052 41.7523) will be ignored. Increasing output
+	accuracy may allow segment to be generated.
+
+
+
+  APERTURES USED:
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.01000                                  DARK 
+  CIRCLE     0.01575                                  DARK 
+  CIRCLE     0.01969                                  DARK 
+  CIRCLE     0.02402                                  DARK 
+  CIRCLE     0.03300                                  DARK 
+  CIRCLE     0.03937                                  DARK 
+  CIRCLE     0.05500                                  DARK 
+  CIRCLE     0.05902                                  DARK 
+  CIRCLE     0.06201                                  DARK 
+  CIRCLE     0.13780                                  DARK 
+  CIRCLE     0.16142                                  DARK 
+  SQUARE     0.05500                     0.000 NO     DARK 
+  SQUARE     0.05902                     0.000 NO     DARK 
+  SQUARE     0.06201                     0.000 NO     DARK 
+  SQUARE     0.13780                     0.000 NO     DARK 
+
+     BOTTOM.gbr created with warnings
+
+
+------------------------------------------------------
+ SUMMARY:
+        Fab.gbr created with warnings
+        slse.gbr created with warnings
+        slpr.gbr created with warnings
+        asse.gbr created with warnings
+        aspr.gbr created with warnings
+        spse.gbr created with warnings
+        sppr.gbr created with warnings
+        smse.gbr created with warnings
+        smpr.gbr created with warnings
+        outline.gbr created with warnings
+        L3.gbr created with warnings
+        TOP.gbr created with warnings
+        BOTTOM.gbr created with warnings
+
+ ARTWORK had warnings

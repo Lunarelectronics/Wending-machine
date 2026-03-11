@@ -1,0 +1,33 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    QUICKPLACE LOG                                                   )
+(                                                                     )
+(    Drawing          : 3.brd                                         )
+(    Software Version : 16.6P004                                      )
+(    Date/Time        : Wed Nov 19 13:43:33 2025                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+State: Placing on layer TOP
+
+         Placed symbol:  U14 / HEADER 4X2_3_6N137_6N137 / 6N137 at (3.0576 170.9945)
+         Placed symbol:  U16 / HEADER 4X2_3_6N137_6N137 / 6N137 at (14.0217 170.9945)
+         Placed symbol:  U26 / MAX485_1_SOIC127P540_8_MAX485 / SOIC127P540_8 at (23.9083 168.3784)
+         Placed symbol:  U18 / HEADER 4X2_3_6N137_6N137 / 6N137 at (34.9814 170.9945)
+         Placed symbol:  J24 / HEADER 7X2_3_GREENHEADER2_2 PIN / GREENHEADER2 at (45.0265 170.2345)
+         Placed symbol:  R60 / R_R1206_2K / R1206 at (52.6961 166.4537)
+         Placed symbol:  R61 / R_R1206_1K / R1206 at (57.7302 166.4537)
+         Placed symbol:  R14 / RES_0_R1206_4.7K / R1206 at (62.7643 166.4537)
+         Placed symbol:  R15 / RES_0_R1206_4.7K / R1206 at (67.7984 166.4537)
+         Placed symbol:  R18 / RES_0_R1206_4.7K / R1206 at (72.8325 166.4537)
+         Placed symbol:  R20 / RES_0_R1206_4.7K / R1206 at (77.8666 166.4537)
+         Placed symbol:  R22 / RES_0_R1206_4.7K / R1206 at (82.9007 166.4537)
+         Placed symbol:  R23 / RES_0_R1206_4.7K / R1206 at (87.9348 166.4537)
+         Placed symbol:  R34 / RES_0_R1206_4.7K / R1206 at (92.9689 166.4537)
+
+
+Placed 14 of 14 applicable (14 total) symbols.
+
+-----------------------------------------------------------------------
+

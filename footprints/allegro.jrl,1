@@ -1,0 +1,14 @@
+\t (00:00:00) allegro 16.6 P004 (v16-6-112G) Windows 32
+\t (00:00:00)     Journal start - Fri Nov 28 18:58:06 2025
+\t (00:00:00)         Host=SYSADMIN User=Ravi Patel Pid=4400 CPUs=8
+\t (00:00:00) 
+\t (00:00:03) Opening existing design...
+\d (00:00:03) Database opened: C:/LUNAR/2025 - PROJECT/NIRAL BHAI HMI/footprints/CON_10P2_2_54.dra
+\i (00:00:03) trapsize 1164
+\i (00:00:04) trapsize 1143
+\i (00:00:04) trapsize 1168
+\i (00:00:04) trapsize 1190
+\i (00:00:04) trapsize 1190
+\i (00:00:05) generaledit 
+\i (00:00:06) exit 
+\t (00:00:07)     Journal end - Fri Nov 28 18:58:13 2025

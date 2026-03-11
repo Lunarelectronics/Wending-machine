@@ -1,0 +1,18 @@
+Date and Time : 11/19/25 16:44:20
+
+--------------------------------------------------
+Checking Schematic: SCHEMATIC1
+--------------------------------------------------
+Checking Electrical Rules 
+
+Checking For Single Node Nets
+WARNING(ORCAP-1600): Net has fewer than two connections PE8/TIM1_CH1N/UART5_TX/QUADSPI_BK2_IO1/FMC_D5/EVENTOUT 
+                    SCHEMATIC1, CPU Interface  (2.90, 13.30) 
+WARNING(ORCAP-1600): Net has fewer than two connections PE7/TIM1_ETR/UART5_RX/QUADSPI_BK2_IO0/FMC_D4/EVENTOUT 
+                    SCHEMATIC1, CPU Interface  (2.90, 13.10) 
+WARNING(ORCAP-1600): Net has fewer than two connections PD9/USART3_RX/FMC_D14/EVENTOUT 
+                    SCHEMATIC1, CPU Interface  (15.60, 14.10) 
+
+Checking For Unconnected Bus Nets
+
+Checking Off-Page Connections

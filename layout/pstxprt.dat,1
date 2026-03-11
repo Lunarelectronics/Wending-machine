@@ -1,0 +1,1510 @@
+FILE_TYPE = EXPANDEDPARTLIST;
+{ Using PSTWRITER 16.6.0 d001Nov-19-2025 at 16:55:33 }
+DIRECTIVES
+ PST_VERSION='PST_HDL_CENTRIC_VERSION_0';
+ ROOT_DRAWING='WENDING_MACHINE';
+ POST_TIME='Sep 10 2012 04:46:09';
+ SOURCE_TOOL='CAPTURE_WRITER';
+END_DIRECTIVES;
+
+PART_NAME
+ C1 'CAP NP_C0603_0.1UF/50V':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712211@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712211@discrete.\cap np.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712211@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C10 'CAP NP_C0603_22PF/10V':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712849@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712849@discrete.\cap np.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712849@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C11 'CAP NP_C0603_2.2UF/35V':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2758771@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2758771@discrete.\cap np.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2758771@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C12 'CAP NP_C0603_2.2UF/35V':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2758741@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2758741@discrete.\cap np.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2758741@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C13 'CAP NP_C0603_0.1UF/50V':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2711877@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2711877@discrete.\cap np.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2711877@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C14 'CAP NP_C0603_22PF/10V':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712767@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712767@discrete.\cap np.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712767@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C15 'CAP NP_C0603_22PF/10V':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712735@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712735@discrete.\cap np.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712735@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C16 'CAP NP_C0603_0.1UF/50V':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2852248@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2852248@discrete.\cap np.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2852248@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C17 'CAP NP_C0603_0.1UF/50V':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2986097@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2986097@discrete.\cap np.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page4_ins2986097@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C18 'CAPACITOR_AECAP-4P3X4P3_10UF':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2884734@DISCRETE.CAPACITOR.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2884734@discrete.\capacitor.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page4_ins2884734@discrete.\capacitor.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C19 'CAP NP_C0603_0.1UF':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2777877@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2777877@discrete.\cap np.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page4_ins2777877@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C2 'CAP NP_C0603_0.1UF/50V':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712237@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712237@discrete.\cap np.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712237@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C20 'CAPACITOR_AECAP-4P3X4P3_10UF':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2777861@DISCRETE.CAPACITOR.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2777861@discrete.\capacitor.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page4_ins2777861@discrete.\capacitor.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C21 'CAP NP_C0603_0.1UF':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2777893@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2777893@discrete.\cap np.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page4_ins2777893@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C3 'CAP NP_C0603_0.1UF/50V':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712313@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712313@discrete.\cap np.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712313@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C4 'CAP NP_C0603_0.1UF/50V':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712371@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712371@discrete.\cap np.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712371@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C5 'CAP NP_C0603_0.1UF/50V':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712437@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712437@discrete.\cap np.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712437@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C6 'CAP NP_C0603_0.1UF/50V':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712499@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712499@discrete.\cap np.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712499@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C7 'CAP NP_C0603_1UF/50V':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2758621@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2758621@discrete.\cap np.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2758621@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C8 'CAP NP_C0603_2.2UF/35V':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2758669@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2758669@discrete.\cap np.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2758669@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C9 'CAP NP_C0603_22PF/10V':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712815@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712815@discrete.\cap np.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712815@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ D1 'DIODE BI-DIR TRIG_17_DBZ3_PESD5':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2986149@V03_AIPL_MTRIX_WEIGHT_INDICATOR.DIODE BI-DIR TRIG_17.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2986149@v03_aipl_mtrix_weight_indicator.\diode bi-dir trig_17.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page4_ins2986149@v03_aipl_mtrix_weight_indicator.\diode bi-dir trig_17.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J1 'HEADER 7X2_0_CON_10P2_2_54_JTAG':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2850366@WEIGHING SCALE_CPU.HEADER 7X2_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2850366@\weighing scale_cpu\.\header 7x2_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2850366@\weighing scale_cpu\.\header 7x2_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J10 'HEADER 7X2_4_GREENHEADER3_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2970051@WENDING_MACHINE.HEADER 7X2_4.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2970051@wending_machine.\header 7x2_4.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2970051@wending_machine.\header 7x2_4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J11 'HEADER 7X2_4_GREENHEADER3_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2972543@WENDING_MACHINE.HEADER 7X2_4.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2972543@wending_machine.\header 7x2_4.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2972543@wending_machine.\header 7x2_4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J12 'HEADER 7X2_4_GREENHEADER3_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2970435@WENDING_MACHINE.HEADER 7X2_4.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2970435@wending_machine.\header 7x2_4.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2970435@wending_machine.\header 7x2_4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J13 'HEADER 7X2_4_GREENHEADER3_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2961609@WENDING_MACHINE.HEADER 7X2_4.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2961609@wending_machine.\header 7x2_4.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2961609@wending_machine.\header 7x2_4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J14 'HEADER 7X2_3_GREENHEADER2_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2961021@WENDING_MACHINE.HEADER 7X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2961021@wending_machine.\header 7x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2961021@wending_machine.\header 7x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J15 'HEADER 7X2_3_GREENHEADER2_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2959677@WENDING_MACHINE.HEADER 7X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2959677@wending_machine.\header 7x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2959677@wending_machine.\header 7x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J16 'HEADER 7X2_3_GREENHEADER2_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2960877@WENDING_MACHINE.HEADER 7X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2960877@wending_machine.\header 7x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2960877@wending_machine.\header 7x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J17 'HEADER 7X2_3_GREENHEADER2_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2959801@WENDING_MACHINE.HEADER 7X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2959801@wending_machine.\header 7x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2959801@wending_machine.\header 7x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J18 'HEADER 7X2_3_GREENHEADER2_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2960735@WENDING_MACHINE.HEADER 7X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2960735@wending_machine.\header 7x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2960735@wending_machine.\header 7x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J19 'HEADER 7X2_3_GREENHEADER2_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2959927@WENDING_MACHINE.HEADER 7X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2959927@wending_machine.\header 7x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2959927@wending_machine.\header 7x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J2 'HEADER 7X2_4_GREENHEADER3_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2967912@WENDING_MACHINE.HEADER 7X2_4.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2967912@wending_machine.\header 7x2_4.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2967912@wending_machine.\header 7x2_4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J20 'HEADER 7X2_3_GREENHEADER2_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2960595@WENDING_MACHINE.HEADER 7X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2960595@wending_machine.\header 7x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2960595@wending_machine.\header 7x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J21 'HEADER 7X2_3_GREENHEADER2_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2960055@WENDING_MACHINE.HEADER 7X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2960055@wending_machine.\header 7x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2960055@wending_machine.\header 7x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J22 'HEADER 7X2_3_GREENHEADER2_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2960457@WENDING_MACHINE.HEADER 7X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2960457@wending_machine.\header 7x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2960457@wending_machine.\header 7x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J23 'HEADER 7X2_3_GREENHEADER2_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2960187@WENDING_MACHINE.HEADER 7X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2960187@wending_machine.\header 7x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2960187@wending_machine.\header 7x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J24 'HEADER 7X2_3_GREENHEADER2_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2985915@WENDING_MACHINE.HEADER 7X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2985915@wending_machine.\header 7x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page4_ins2985915@wending_machine.\header 7x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J25 'HEADER 7X2_3_GREENHEADER2_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2982635@WENDING_MACHINE.HEADER 7X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2982635@wending_machine.\header 7x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page4_ins2982635@wending_machine.\header 7x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J26 'HEADER 7X2_5_CON_10P2_2_54_EXTR':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2992521@WENDING_MACHINE.HEADER 7X2_5.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2992521@wending_machine.\header 7x2_5.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2992521@wending_machine.\header 7x2_5.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J3 'HEADER 7X2_4_GREENHEADER3_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2970833@WENDING_MACHINE.HEADER 7X2_4.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2970833@wending_machine.\header 7x2_4.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2970833@wending_machine.\header 7x2_4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J4 'HEADER 7X2_4_GREENHEADER3_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2968971@WENDING_MACHINE.HEADER 7X2_4.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2968971@wending_machine.\header 7x2_4.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2968971@wending_machine.\header 7x2_4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J5 'HEADER 7X2_4_GREENHEADER3_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2971243@WENDING_MACHINE.HEADER 7X2_4.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2971243@wending_machine.\header 7x2_4.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2971243@wending_machine.\header 7x2_4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J6 'HEADER 7X2_4_GREENHEADER3_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2969319@WENDING_MACHINE.HEADER 7X2_4.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2969319@wending_machine.\header 7x2_4.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2969319@wending_machine.\header 7x2_4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J7 'HEADER 7X2_4_GREENHEADER3_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2971663@WENDING_MACHINE.HEADER 7X2_4.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2971663@wending_machine.\header 7x2_4.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2971663@wending_machine.\header 7x2_4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J8 'HEADER 7X2_4_GREENHEADER3_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2969679@WENDING_MACHINE.HEADER 7X2_4.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2969679@wending_machine.\header 7x2_4.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2969679@wending_machine.\header 7x2_4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J9 'HEADER 7X2_4_GREENHEADER3_2 PIN':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2972097@WENDING_MACHINE.HEADER 7X2_4.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2972097@wending_machine.\header 7x2_4.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2972097@wending_machine.\header 7x2_4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ JH1 'HEADER 1_MOUNTING_HOLE_HEADER 1':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2827644@CONNECTOR.HEADER 1.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2827644@connector.\header 1.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page4_ins2827644@connector.\header 1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ JH2 'HEADER 1_MOUNTING_HOLE_HEADER 1':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2827656@CONNECTOR.HEADER 1.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2827656@connector.\header 1.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page4_ins2827656@connector.\header 1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ JH3 'HEADER 1_MOUNTING_HOLE_HEADER 1':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2827668@CONNECTOR.HEADER 1.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2827668@connector.\header 1.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page4_ins2827668@connector.\header 1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ JH4 'HEADER 1_MOUNTING_HOLE_HEADER 1':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2827448@CONNECTOR.HEADER 1.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2827448@connector.\header 1.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page4_ins2827448@connector.\header 1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ L1 'INDUCTOR_0805_22UH':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712191@DISCRETE.INDUCTOR.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712191@discrete.\inductor.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712191@discrete.\inductor.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ L2 'INDUCTOR_0805_22UH':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712261@DISCRETE.INDUCTOR.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712261@discrete.\inductor.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712261@discrete.\inductor.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ L3 'INDUCTOR_0805_22UH':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712341@DISCRETE.INDUCTOR.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712341@discrete.\inductor.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712341@discrete.\inductor.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ L4 'INDUCTOR_0805_22UH':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712403@DISCRETE.INDUCTOR.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712403@discrete.\inductor.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712403@discrete.\inductor.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ L5 'INDUCTOR_0805_22UH':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712457@DISCRETE.INDUCTOR.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712457@discrete.\inductor.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712457@discrete.\inductor.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ L6 'INDUCTOR_0805_22UH':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712535@DISCRETE.INDUCTOR.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712535@discrete.\inductor.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712535@discrete.\inductor.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ L7 'LINE FILTER_2_4FLATLEAD740P250_':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2985999@ACCORD INTELLIGENT TERMINAL.LINE FILTER_2.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2985999@\accord intelligent terminal\.\line filter_2.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page4_ins2985999@\accord intelligent terminal\.\line filter_2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ NO_PB1 'PUSH BUTTON_0_SWITCH_TAC1_PUSH':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2711839@V03_AIPL_MTRIX_WEIGHT_INDICATOR.PUSH BUTTON_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2711839@v03_aipl_mtrix_weight_indicator.\push button_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2711839@v03_aipl_mtrix_weight_indicator.\push button_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R1 'RES_0_R1206_0E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2758563@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2758563@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2758563@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R10 'RES_0_R1206_10K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712943@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712943@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712943@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R11 'RES_0_R1206_10K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2713423@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2713423@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2713423@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R12 'R_R1206_10K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2852312@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2852312@discrete.\r.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2852312@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R13 'R_R1206_10K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2852286@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2852286@discrete.\r.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2852286@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R14 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2986840@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2986840@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2986840@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R15 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2987841@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2987841@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2987841@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R16 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2968746@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2968746@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2968746@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R17 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2970933@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2970933@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2970933@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R18 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2987321@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2987321@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2987321@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R19 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2969071@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2969071@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2969071@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R2 'RES_0_R1206_10K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2711861@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2711861@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2711861@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R20 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2987952@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2987952@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2987952@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R21 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2971343@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2971343@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2971343@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R22 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2987419@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2987419@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2987419@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R23 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2988066@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2988066@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2988066@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R24 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2969419@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2969419@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2969419@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R25 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2971763@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2971763@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2971763@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R26 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2987522@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2987522@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2987522@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R27 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2988185@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2988185@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2988185@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R28 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2969779@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2969779@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2969779@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R29 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2972197@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2972197@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2972197@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R3 'RES_0_R1206_1M':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712707@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712707@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712707@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R30 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2987624@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2987624@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2987624@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R31 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2988309@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2988309@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2988309@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R32 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2970151@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2970151@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2970151@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R33 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2972643@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2972643@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2972643@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R34 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2987729@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2987729@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2987729@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R35 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2970535@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2970535@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2970535@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R36 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2952531@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2952531@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2952531@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R37 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2952451@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2952451@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2952451@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R38 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2954845@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2954845@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2954845@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R39 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2954765@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2954765@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2954765@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R4 'RES_0_R1206_0E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712913@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712913@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712913@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R40 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2952801@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2952801@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2952801@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R41 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2954893@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2954893@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2954893@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R42 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2954973@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2954973@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2954973@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R43 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2952721@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2952721@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2952721@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R44 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2953209@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2953209@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2953209@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R45 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2955105@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2955105@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2955105@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R46 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2953129@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2953129@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2953129@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R47 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2955031@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2955031@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2955031@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R48 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2955233@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2955233@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2955233@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R49 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2953257@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2953257@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2953257@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R5 'RES_0_R1206_10K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2713351@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2713351@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2713351@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R50 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2953337@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2953337@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2953337@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R51 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2955159@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2955159@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2955159@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R52 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2953687@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2953687@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2953687@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R53 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2953767@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2953767@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2953767@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R54 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2955361@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2955361@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2955361@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R55 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2955287@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2955287@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2955287@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R56 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2953815@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2953815@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2953815@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R57 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2953895@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2953895@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2953895@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R58 'RES_0_R1206_4.7K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2956948@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2956948@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2956948@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R59 'RES_0_R1206_330E':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2956886@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2956886@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2956886@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R6 'RES_0_R1206_10K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2713315@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2713315@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2713315@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R60 'R_R1206_2K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2986195@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2986195@discrete.\r.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page4_ins2986195@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R61 'R_R1206_1K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2986167@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2986167@discrete.\r.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page4_ins2986167@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R7 'RES_0_R1206_10K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2713299@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2713299@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2713299@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R8 'RES_0_R1206_10K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2713283@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2713283@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2713283@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R9 'RES_0_R1206_10K':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712987@EI_STANLEY_PUMP CONTROLLER BOARD_16_00480_01.RES_0.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712987@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712987@\ei_stanley_pump controller board_16_00480_01\.\res_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U1 '83C51SLAH/FP_5_STM32F446VCT6_ST':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2758347@WENDING_MACHINE.83C51SLAH/FP_5.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2758347@wending_machine.\83c51slah/fp_5.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2758347@wending_machine.\83c51slah/fp_5.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U10 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2972133@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2972133@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2972133@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U11 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2970087@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2970087@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2970087@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U12 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2972579@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2972579@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2972579@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U13 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2970471@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2970471@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2970471@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U14 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2952551@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2952551@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2952551@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U15 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2954865@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2954865@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2954865@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U16 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2952821@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2952821@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2952821@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U17 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2954993@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2954993@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2954993@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U18 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2953229@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2953229@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2953229@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U19 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2955121@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2955121@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2955121@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U2 'AT24C01A-1_6.8_SOIC-8_3P91X4P9_':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2852206@AES-SCH1405.AT24C01A-1_6.8.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2852206@\aes-sch1405\.\at24c01a-1_6.8.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2852206@\aes-sch1405\.\at24c01a-1_6.8.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U20 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2953357@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2953357@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2953357@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U21 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2955249@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2955249@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2955249@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U22 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2953787@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2953787@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2953787@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U23 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2955377@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2955377@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2955377@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U24 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2953915@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2953915@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2953915@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U25 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2956964@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2956964@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page3_ins2956964@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U26 'MAX485_1_SOIC127P540_8_MAX485':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2986117@ACCORD INTELLIGENT TERMINAL.MAX485_1.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2986117@\accord intelligent terminal\.\max485_1.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page4_ins2986117@\accord intelligent terminal\.\max485_1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U27 'LM7805/TO_6_SOT-223-4_AMS1117':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2777909@UPS.LM7805/TO_6.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2777909@ups.\lm7805/to_6.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page4_ins2777909@ups.\lm7805/to_6.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U3 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2968559@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2968559@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2968559@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U4 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2970869@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2970869@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2970869@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U5 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2969007@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2969007@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2969007@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U6 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2971279@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2971279@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2971279@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U7 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2969355@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2969355@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2969355@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U8 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2971699@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2971699@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2971699@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U9 'HEADER 4X2_3_6N137_6N137':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2969715@WENDING_MACHINE.HEADER 4X2_3.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2969715@wending_machine.\header 4x2_3.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page2_ins2969715@wending_machine.\header 4x2_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ Y1 'CRYSTAL_1_CRYSTAL_RTC_32.768KHZ':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712639@03V_SCH_CPU_CARD_AIT.CRYSTAL_1.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712639@\03v_sch_cpu_card_ait\.\crystal_1.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712639@\03v_sch_cpu_card_ait\.\crystal_1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ Y2 'CRYSTAL_HC-49_8MHZ':;
+
+SECTION_NUMBER 1
+ '@WENDING_MACHINE.SCHEMATIC1(SCH_1):INS2712691@DISCRETE.CRYSTAL.NORMAL(CHIPS)':
+ C_PATH='@wending_machine.schematic1(sch_1):ins2712691@discrete.\crystal.normal\(chips)',
+ P_PATH='@wending_machine.schematic1(sch_1):page1_ins2712691@discrete.\crystal.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+END.

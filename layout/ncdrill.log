@@ -1,0 +1,76 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    NC DRILL Log                                                     )
+(                                                                     )
+(    Drawing          : #Taaaaey10768.tmp                             )
+(    Software Version : 16.6P004                                      )
+(    Date/Time        : Thu Nov 20 16:00:32 2025                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+
+ Processing NC Parameters file 'nc_param.txt' ...
+
+ NC PARAMETERS
+ -------------
+
+ FORMAT   		2.5
+ MACHINE-OFFSET		x:0.000000	y:0.000000
+ FEEDRATE		1
+ COORDINATES		ABSOLUTE
+ OUTPUT-UNITS		ENGLISH
+ TOOL-ORDER		INCREASING
+ REPEAT-CODES		YES
+ SUPPRESS-LEAD-ZEROES	NO
+ SUPPRESS-TRAIL-ZEROES	NO
+ SUPPRESS-EQUAL		NO
+ TOOL-SELECT		YES
+ HEADER			none
+ LEADER			12
+ CODE			ASCII
+ SEPARATE		NO
+ SEPARATE-ROUTING	NO
+ OPTIMIZE_DRILLING	NO
+ ENHANCED_EXCELLON	YES
+ SCALE			1.000000
+
+ WARNING(SPMHMF-363): Units system is being switched when generating drill output file data.
+ WARNING(SPMHMF-368): Cannot find NC Drill tool file 'nc_tools.txt'
+ WARNING(SPMHMF-369): ... will auto-generate tool file 'nc_tools_auto.txt'.
+
+
+     Auto-generating tool file 'nc_tools_auto.txt' ...
+
+           Size  Plating  Tool        + Tolerance  - Tolerance
+
+         0.3051  P        T01            0.075900     0.075900
+         0.6858  P        T02            0.000000     0.000000
+         0.8890  P        T03            0.000000     0.000000
+         0.9911  P        T04            0.075900     0.075900
+         1.0671  P        T05            0.075900     0.075900
+         1.5000  P        T06            0.000000     0.000000
+         4.0000  P        T07            0.000000     0.000000
+
+
+ Drill files being output to directory 'C:/LUNAR/2025 - PROJECT/NIRAL BHAI HMI/layout' ...
+
+
+
+     'WENDING_MACHINE-1-2.drl' created for holes connecting TOP and BOTTOM
+     ---------------------------------------------------------------------
+
+     Tool  Num     Size      +/- Tolerance     Plating   Quantity
+
+     T01    1.  12.0118    2.9882/  2.9882      PLATED        294
+     T02    2.  27.0000    0.0000/  0.0000      PLATED          4
+     T03    3.  35.0000    0.0000/  0.0000      PLATED          8
+     T04    4.  39.0197    2.9882/  2.9882      PLATED          4
+     T05    5.  42.0118    2.9882/  2.9882      PLATED         10
+     T06    6.  59.0551    0.0000/  0.0000      PLATED         60
+     T07    7. 157.4803    0.0000/  0.0000      PLATED          4
+
+     ---- Total holes:                                        384
+
+     ---- Total head travel:              16.73 feet (5.10 meters)
+

@@ -1,0 +1,91 @@
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   1  |
+|------------------------------------------------------------------------------|
+|  C:/LUNAR/2025 - PROJECT/NIRAL BHAI HMI/layout/9.brd                         |
+|                                                    Thu Nov 20 11:54:39 2025  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  IR10_CPU     pins DELETED FROM this net (pin now not on any net)
+                                 U1.83           63.4521 44.1943
+                - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+               pins ADDED TO this existing net (pins not previously on any net)
+                                 U1.64           56.2721 39.0143
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  IR11_CPU     pins DELETED FROM this net (pin now not on any net)
+                                 U1.84           63.4521 44.6943
+                - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+               pins ADDED TO this existing net (pins not previously on any net)
+                                 U1.65           56.7721 39.0143
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  IR1_CPU      pins DELETED FROM this net (pin now not on any net)
+                                 U1.68           58.2721 39.0143
+                - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+               pins ADDED TO this existing net (pins not previously on any net)
+                                 U1.51           49.7721 39.0143
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  IR2_CPU      pins DELETED FROM this net (pin now not on any net)
+                                 U1.69           58.7721 39.0143
+                - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+               pins ADDED TO this existing net (pins not previously on any net)
+                                 U1.52           50.2721 39.0143
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  IR3_CPU      pins DELETED FROM this net (pin now not on any net)
+                                 U1.70           59.2721 39.0143
+                - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+               pins ADDED TO this existing net (pins not previously on any net)
+                                 U1.53           50.7721 39.0143
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  IR4_CPU      pins DELETED FROM this net (pin now not on any net)
+                                 U1.71           59.7721 39.0143
+                - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+               pins ADDED TO this existing net (pins not previously on any net)
+                                 U1.54           51.2721 39.0143
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  IR5_CPU      pins DELETED FROM this net (pin now not on any net)
+                                 U1.78           63.4521 41.6943
+                - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+               pins ADDED TO this existing net (pins not previously on any net)
+                                 U1.55           51.7721 39.0143
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  IR6_CPU      pins DELETED FROM this net (pin now not on any net)
+                                 U1.79           63.4521 42.1943
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   2  |
+|------------------------------------------------------------------------------|
+|  C:/LUNAR/2025 - PROJECT/NIRAL BHAI HMI/layout/9.brd                         |
+|                                                    Thu Nov 20 11:54:39 2025  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  IR7_CPU      pins DELETED FROM this net (pin now not on any net)
+                                 U1.80           63.4521 42.6943
+                - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+               pins ADDED TO this existing net (pins not previously on any net)
+                                 U1.57           52.7721 39.0143
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  IR8_CPU      pins DELETED FROM this net (pin now not on any net)
+                                 U1.81           63.4521 43.1943
+                - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+               pins ADDED TO this existing net (pins not previously on any net)
+                                 U1.58           53.2721 39.0143
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  IR9_CPU      pins DELETED FROM this net (pin now not on any net)
+                                 U1.82           63.4521 43.6943
+                - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+               pins ADDED TO this existing net (pins not previously on any net)
+                                 U1.63           55.7721 39.0143
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PD9/USART3_RX/FMC_D14/EVENTOUT pins MOVED FROM this net (to net name listed on right)
+                                 U1.56           52.2721 39.0143
+                                                                        IR6_CPU
+|------------------------------------------------------------------------------|
+|   total ECO changes reported  22                                             |
+|------------------------------------------------------------------------------|

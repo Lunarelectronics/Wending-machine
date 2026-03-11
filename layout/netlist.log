@@ -1,0 +1,83 @@
+{ Using PSTWRITER 16.6.0 d001Nov-20-2025 at 11:54:35 }
+
+#1 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.39" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "PE8/TIM1_CH1N/UART5_TX/QUADSPI_BK2_IO1/FMC_D5/EVENTOUT".
+#2 WARNING(ORCAP-36005): Net "PE8/TIM1_CH1N/UART5_TX/QUADSPI_BK2_IO1/FMC_D5/EVENTOUT" is renamed to "PE8/TIM1_CH1N/UART5_TX/QUADSPI_".
+#3 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.38" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "PE7/TIM1_ETR/UART5_RX/QUADSPI_BK2_IO0/FMC_D4/EVENTOUT".
+#4 WARNING(ORCAP-36005): Net "PE7/TIM1_ETR/UART5_RX/QUADSPI_BK2_IO0/FMC_D4/EVENTOUT" is renamed to "PE7/TIM1_ETR/UART5_RX/QUADSPI_B".
+#5 WARNING(ORCAP-36038): "No_connect" property on Pin "J4.2" ignored for J4: SCHEMATIC1, IR Sensor interface (5.70, 2.00). Connecting pin to net "N2969069".
+#6 WARNING(ORCAP-36038): "No_connect" property on Pin "J6.2" ignored for J6: SCHEMATIC1, IR Sensor interface (5.70, 3.30). Connecting pin to net "N2969417".
+#7 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.66" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "EEPROM_SDA".
+#8 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.67" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "EEPROM_SCL".
+#9 WARNING(ORCAP-36038): "No_connect" property on Pin "J8.2" ignored for J8: SCHEMATIC1, IR Sensor interface (5.70, 4.60). Connecting pin to net "N2969777".
+#10 WARNING(ORCAP-36038): "No_connect" property on Pin "J10.2" ignored for J10: SCHEMATIC1, IR Sensor interface (5.70, 5.90). Connecting pin to net "N2970149".
+#11 WARNING(ORCAP-36038): "No_connect" property on Pin "J15.2" ignored for J15: SCHEMATIC1, Motor drive interface (6.10, 2.10). Connecting pin to net "GND".
+#12 WARNING(ORCAP-36038): "No_connect" property on Pin "J17.2" ignored for J17: SCHEMATIC1, Motor drive interface (6.10, 3.40). Connecting pin to net "GND".
+#13 WARNING(ORCAP-36038): "No_connect" property on Pin "J19.2" ignored for J19: SCHEMATIC1, Motor drive interface (6.10, 4.70). Connecting pin to net "GND".
+#14 WARNING(ORCAP-36038): "No_connect" property on Pin "J21.2" ignored for J21: SCHEMATIC1, Motor drive interface (6.10, 6.00). Connecting pin to net "GND".
+#15 WARNING(ORCAP-36038): "No_connect" property on Pin "J23.2" ignored for J23: SCHEMATIC1, Motor drive interface (6.10, 7.30). Connecting pin to net "GND".
+#16 WARNING(ORCAP-36038): "No_connect" property on Pin "J22.2" ignored for J22: SCHEMATIC1, Motor drive interface (13.30, 6.00). Connecting pin to net "GND".
+#17 WARNING(ORCAP-36038): "No_connect" property on Pin "J20.2" ignored for J20: SCHEMATIC1, Motor drive interface (13.30, 4.70). Connecting pin to net "GND".
+#18 WARNING(ORCAP-36038): "No_connect" property on Pin "J18.2" ignored for J18: SCHEMATIC1, Motor drive interface (13.30, 3.40). Connecting pin to net "GND".
+#19 WARNING(ORCAP-36038): "No_connect" property on Pin "J16.2" ignored for J16: SCHEMATIC1, Motor drive interface (13.30, 2.10). Connecting pin to net "GND".
+#20 WARNING(ORCAP-36038): "No_connect" property on Pin "J14.2" ignored for J14: SCHEMATIC1, Motor drive interface (13.30, 0.80). Connecting pin to net "GND".
+#21 WARNING(ORCAP-36038): "No_connect" property on Pin "J25.2" ignored for J25: SCHEMATIC1, SMPS (1.00, 5.20). Connecting pin to net "GND".
+#22 WARNING(ORCAP-36038): "No_connect" property on Pin "J12.2" ignored for J12: SCHEMATIC1, IR Sensor interface (5.70, 7.20). Connecting pin to net "N2970533".
+#23 WARNING(ORCAP-36038): "No_connect" property on Pin "J24.2" ignored for J24: SCHEMATIC1, SMPS (6.50, 1.90). Connecting pin to net "B1_OUT".
+#24 WARNING(ORCAP-36038): "No_connect" property on Pin "J3.2" ignored for J3: SCHEMATIC1, IR Sensor interface (12.30, 0.70). Connecting pin to net "N2970931".
+#25 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.91" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "TXENB_ISO".
+#26 WARNING(ORCAP-36038): "No_connect" property on Pin "J5.2" ignored for J5: SCHEMATIC1, IR Sensor interface (12.30, 2.00). Connecting pin to net "N2971341".
+#27 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.40" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "EXTRA1".
+#28 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.41" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "EXTRA2".
+#29 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.42" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "EXTRA3".
+#30 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.43" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "EXTRA4".
+#31 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.44" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "EXTRA5".
+#32 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.45" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "EXTRA6".
+#33 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.46" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "EXTRA7".
+#34 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.47" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "EXTRA8".
+#35 WARNING(ORCAP-36038): "No_connect" property on Pin "J7.2" ignored for J7: SCHEMATIC1, IR Sensor interface (12.30, 3.30). Connecting pin to net "N2971761".
+#36 WARNING(ORCAP-36038): "No_connect" property on Pin "J13.2" ignored for J13: SCHEMATIC1, Motor drive interface (6.10, 0.70). Connecting pin to net "CLK_M1_OUTPUT".
+#37 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.23" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "CLK_M1_CPU".
+#38 WARNING(ORCAP-36038): "No_connect" property on Pin "J9.2" ignored for J9: SCHEMATIC1, IR Sensor interface (12.30, 4.60). Connecting pin to net "N2972195".
+#39 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.24" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "CLK_M2_CPU".
+#40 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.25" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "CLK_M3_CPU".
+#41 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.26" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "CLK_M4_CPU".
+#42 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.32" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "CLK_M6_CPU".
+#43 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.35" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "CLK_M7_CPU".
+#44 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.36" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "CLK_M8_CPU".
+#45 WARNING(ORCAP-36038): "No_connect" property on Pin "J11.2" ignored for J11: SCHEMATIC1, IR Sensor interface (12.30, 5.90). Connecting pin to net "N2972641".
+#46 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.59" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "CLK_M9_CPU".
+#47 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.60" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "CLK_M10_CPU".
+#48 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.61" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "CLK_M11_CPU".
+#49 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.62" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "DIR_M1_CPU".
+#50 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.51" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "IR1_CPU".
+#51 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.52" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "IR2_CPU".
+#52 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.53" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "IR3_CPU".
+#53 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.54" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "IR4_CPU".
+#54 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.55" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "IR5_CPU".
+#55 WARNING(ORCAP-36038): "No_connect" property on Pin "J2.2" ignored for J2: SCHEMATIC1, IR Sensor interface (5.70, 0.70). Connecting pin to net "N2968766".
+#56 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.57" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "IR7_CPU".
+#57 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.58" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "IR8_CPU".
+#58 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.63" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "IR9_CPU".
+#59 WARNING(ORCAP-36038): "No_connect" property on Pin "U1.64" ignored for U1: SCHEMATIC1, CPU Interface (3.20, 4.20). Connecting pin to net "IR10_CPU".
+#60 WARNING(ORCAP-36006): Part Name "DIODE BI-DIR TRIG_17_DBZ3_PESD5V0L2BT(SOT23)" is renamed to "DIODE BI-DIR TRIG_17_DBZ3_PESD5".
+#61 WARNING(ORCAP-36006): Part Name "HEADER 7X2_0_CON_10P2_2_54_JTAG INTERFACE" is renamed to "HEADER 7X2_0_CON_10P2_2_54_JTAG".
+#62 WARNING(ORCAP-36006): Part Name "HEADER 7X2_4_GREENHEADER3_2 PIN HEADER" is renamed to "HEADER 7X2_4_GREENHEADER3_2 PIN".
+#63 WARNING(ORCAP-36006): Part Name "HEADER 7X2_3_GREENHEADER2_2 PIN HEADER" is renamed to "HEADER 7X2_3_GREENHEADER2_2 PIN".
+#64 WARNING(ORCAP-36006): Part Name "HEADER 7X2_6_CON_8P_2MM_EXTRA IOS" is renamed to "HEADER 7X2_6_CON_8P_2MM_EXTRA I".
+#65 WARNING(ORCAP-36006): Part Name "LINE FILTER_2_4FLATLEAD740P250_4_ACM2012H" is renamed to "LINE FILTER_2_4FLATLEAD740P250_".
+#66 WARNING(ORCAP-36006): Part Name "PUSH BUTTON_0_SWITCH_TAC1_PUSH BUTTON" is renamed to "PUSH BUTTON_0_SWITCH_TAC1_PUSH".
+#67 WARNING(ORCAP-36006): Part Name "83C51SLAH/FP_5_STM32F446VCT6_STM32F446VCT6-ND" is renamed to "83C51SLAH/FP_5_STM32F446VCT6_ST".
+#68 WARNING(ORCAP-36042): Pin "PE7/TIM1_ETR/UART5_RX/QUADSPI_BK2_IO0/FMC_D4/EVENTOUT" is renamed to "PE7/TIM1_ETR/UART5_RX/QUADSPI_B" as visible power pin of same name already exists in Package 83C51SLAH/FP_5 , U1: SCHEMATIC1, CPU Interface (3.20, 4.20).
+#69 WARNING(ORCAP-36042): Pin "PE8/TIM1_CH1N/UART5_TX/QUADSPI_BK2_IO1/FMC_D5/EVENTOUT" is renamed to "PE8/TIM1_CH1N/UART5_TX/QUADSPI_" as visible power pin of same name already exists in Package 83C51SLAH/FP_5 , U1: SCHEMATIC1, CPU Interface (3.20, 4.20).
+#70 WARNING(ORCAP-36042): Pin "PB7/TIM4_CH2/I2C1_SDA/USART1_RX/SPDIFRX_IN0/FMC_NL/DCMI_VSYNC/EVENTOUT" is renamed to "PB7/TIM4_CH2/I2C1_SDA/USART1_RX" as visible power pin of same name already exists in Package 83C51SLAH/FP_5 , U1: SCHEMATIC1, CPU Interface (3.20, 4.20).
+#71 WARNING(ORCAP-36006): Part Name "AT24C01A-1_6.8_SOIC-8_3P91X4P9_AT24C02" is renamed to "AT24C01A-1_6.8_SOIC-8_3P91X4P9_".
+INFO(ORCAP-36080): Scanning netlist files ...
+
+Loading... C:\LUNAR\2025 - PROJECT\NIRAL BHAI HMI\LAYOUT/pstchip.dat
+
+Loading... C:\LUNAR\2025 - PROJECT\NIRAL BHAI HMI\LAYOUT/pstchip.dat
+
+Loading... C:\LUNAR\2025 - PROJECT\NIRAL BHAI HMI\LAYOUT/pstxprt.dat
+
+Loading... C:\LUNAR\2025 - PROJECT\NIRAL BHAI HMI\LAYOUT/pstxnet.dat
+packaging the design view...
