@@ -100,11 +100,6 @@
   (GlobalState
     (FileView
       (Path "Design Resources")
-      (Path "Design Resources"
-         "c:\lunar\2025 - project\niral bhai hmi\schematic\wending_machine.dsn")
-      (Path "Design Resources"
-         "c:\lunar\2025 - project\niral bhai hmi\schematic\wending_machine.dsn"
-         "SCHEMATIC1")
       (Path "Outputs"))
     (HierarchyView)
     (Doc
@@ -115,34 +110,45 @@
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -8 -31 78 1714 78 530")
+        (Placement "44 0 1 -1 -1 -8 -31 52 1688 52 504")
         (Scroll "-308 0")
         (Zoom "64")
         (Occurrence "/"))
       (Path
-         "C:\LUNAR\2025 - PROJECT\NIRAL BHAI HMI\SCHEMATIC\WENDING_MACHINE.DSN")
+         "C:\LUNAR\2025 - PROJECT\WENDING-MACHINE\SCHEMATIC\WENDING_MACHINE.DSN")
       (Schematic "SCHEMATIC1")
       (Page "SMPS"))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 2 3 -1 -1 -8 -31 130 1766 130 582")
-        (Scroll "0 239")
-        (Zoom "62")
+        (Placement "44 0 1 -1 -1 -8 -31 78 1714 78 530")
+        (Scroll "0 0")
+        (Zoom "128")
         (Occurrence "/"))
       (Path
-         "C:\LUNAR\2025 - PROJECT\NIRAL BHAI HMI\SCHEMATIC\WENDING_MACHINE.DSN")
+         "C:\LUNAR\2025 - PROJECT\WENDING-MACHINE\SCHEMATIC\WENDING_MACHINE.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "IR Sensor interface"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 2 3 -1 -1 -8 -31 104 1740 104 556")
+        (Scroll "3331 1726")
+        (Zoom "160")
+        (Occurrence "/"))
+      (Path
+         "C:\LUNAR\2025 - PROJECT\WENDING-MACHINE\SCHEMATIC\WENDING_MACHINE.DSN")
       (Schematic "SCHEMATIC1")
       (Page "CPU Interface"))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -8 -31 156 1792 156 608")
-        (Scroll "-308 0")
-        (Zoom "64")
+        (Placement "44 0 1 -1 -1 -8 -31 130 1686 130 582")
+        (Scroll "-435 0")
+        (Zoom "42")
         (Occurrence "/"))
       (Path
-         "C:\LUNAR\2025 - PROJECT\NIRAL BHAI HMI\SCHEMATIC\WENDING_MACHINE.DSN")
+         "C:\LUNAR\2025 - PROJECT\WENDING-MACHINE\SCHEMATIC\WENDING_MACHINE.DSN")
       (Schematic "SCHEMATIC1")
       (Page "Motor drive interface")))
   (MPSSessionName "Ravi Patel")
